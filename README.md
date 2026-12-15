@@ -1,4 +1,4 @@
-# Nikon Z 6II · T8-DISP 实验扩展模块
+# Z6II-Plus · Nikon Z 6II 实验扩展模块
 
 **Pre-release · 仅限 Z 6II / C 1.70 / 已安装兼容加载器 · 未经长期验证**
 
@@ -29,7 +29,7 @@
 | RAW video | 仅普通 1080p30 尝试并行写入 ZRV。**无配置时菜单默认 12-bit 开启，初次请手动关闭。** |
 | 普通视频时长与方向 | 沿用上游实现。无法保证持续录制或所有播放器识别。 |
 
-[使用步骤与回退](GUIDE.md) · [测试记录和已知故障](TESTING.md) · 下载入口为仓库 Releases → t8-disp-pre.1
+[使用步骤与回退](GUIDE.md) · [测试记录和已知故障](TESTING.md) · [下载 T8-DISP 测试版](https://github.com/ypfxiyue/Z6II-Plus/releases/tag/t8-disp-pre.1)
 
 ## 文件身份
 

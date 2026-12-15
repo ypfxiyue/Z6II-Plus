@@ -1,4 +1,4 @@
-# T8-DISP 使用与回退手册
+# Z6II-Plus · T8-DISP 使用与回退手册
 
 [返回首页](README.md) · [已知问题](TESTING.md) · [许可和参考](NOTICE.md)
 
