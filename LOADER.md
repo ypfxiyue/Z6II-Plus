@@ -11,7 +11,7 @@
 |---|---|---|
 | `Z6_2_0170.bin` | [尼康原厂 C 1.70 下载页](https://downloadcenter.nikonimglib.com/zh-cn/download/fw/560.html) | 生成工具的输入。保存在电脑上，原样备份。 |
 | **`Z6_2_0170_loader.bin`** | 用下方上游工具在电脑生成 | **仅首次安装**放卡根目录，通过机身固件升级菜单刷写。 |
-| **`Z62APP.BIN`** | [Z6II-Plus 测试包](https://github.com/ypfxiyue/Z6II-Plus/releases/tag/t8-disp-pre.1)解压得到 | **加载器安装完成后**放卡根目录，正常开机加载。绝不能当作升级包。 |
+| **`Z62APP.BIN`** | [Z6II-Plus 测试包](https://github.com/ypfxiyue/Z6II-Plus/releases/tag/v0.1.0)解压得到 | **加载器安装完成后**放卡根目录，正常开机加载。绝不能当作升级包。 |
 
 本页按 [xioi 原作者安装教程](https://github.com/xioi/z6iifw_patch/tree/553e0c601c907302ef9938492df01014214d9257#安装教程) 整理。下述校验值来自[该版本生成工具](https://github.com/xioi/z6iifw_patch/blob/553e0c601c907302ef9938492df01014214d9257/tools/build_loader_firmware.py)。尼康下载页只提供原厂文件和官方更新说明，不为第三方加载器提供保证。
 
@@ -71,6 +71,6 @@ Linux 也可用 `sha256sum release/Z6_2_0170_loader.bin`。逐位核对**输出*
 
 ## 第四步　安装 Z6II-Plus
 
-从[测试版发布页](https://github.com/ypfxiyue/Z6II-Plus/releases/tag/t8-disp-pre.1)下载指定 ZIP。按[卡载模块手册](GUIDE.md)校验、复制 Z62APP.BIN，再正常开机。此时**不要再次进入升级菜单**。在「设定」中找 DISP quick menu、Date folders、Motion photo 和 RAW video。首次先关闭额外写卡功能。
+从[测试版发布页](https://github.com/ypfxiyue/Z6II-Plus/releases/tag/v0.1.0)下载指定 ZIP。按[卡载模块手册](GUIDE.md)校验、复制 Z62APP.BIN，再正常开机。此时**不要再次进入升级菜单**。在「设定」中找 快速 DISP、日期文件夹、实况照片 和 RAW video。首次先关闭额外写卡功能。
 
 加载器驻留机身，启动时按上游顺序尝试 B 盘、A 盘中的同名模块。两张卡同时存在模块时可能加载旧版。未找到可用模块时通常继续原有启动流程。**取卡或移除模块不会卸载加载器，也不能保证修复启动故障。** 具体回退和故障处理见[手册末节](GUIDE.md)。
